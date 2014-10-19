@@ -6,7 +6,7 @@
 * Departure World
 
 
-[Todos]
+[[Todos]]
 
 [Structure]
 
