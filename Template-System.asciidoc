@@ -1,0 +1,35 @@
+The Template System, Temple, is in ~np~html/temple.php~/np~.
+
+The Template System fills in variables in templates, which may be stored in files or produced with html-generation functions.  A replacements array specifies the template values, with keys for the template variables, and values which may themselves be arrays.
+
+!! Basic Features
+
+* Templates may be defined recursively, and use relative variable names
+* Template files are normal php files (and can contain php code)
+* Globals, constants, and many other variables are by default available for replacement
+
+!! Syntax
+
+Variable replacements are specified as &quot;~np~${foo}~/np~&quot; or &quot;~np~${foo[bar]}~/np~&quot; (when a particular element of a sub-array is desired).  Recursive variable inclusion can be specified either in relative terms (e.g. if ~np~$foo~/np~ is an array containing ~np~$foo['bar']~/np~, &quot;~np~${bar}~/np~&quot; may be used in any templates also contained within the $foo array) or absolute terms (e.g., ~np~${foo[bar]}~/np~).  Relative definitions take precedence.
+
+Recursive templates are particularly useful for programmatic generation of html files (and sections thereof).
+
+Suppose a function specifies its replacement array in ~np~$repl['sub']~/np~, so that one such variable is ~np~$repl['sub']['name']~/np~, and that it also returns its own sub-template as an element of this array-- conventionally, ~np~$repl['sub']['']~/np~.
+
+A page-level template can use the variable &quot;~np~${sub[]}~/np~&quot;, while the ~np~$repl['sub']['']~/np~ template can refer directly to &quot;~np~${name}~/np~&quot;.
+
+A default value can be specified, if none is found in the replacements array.  &quot;~np~${foo:Hello World!}~/np~&quot; will produce &quot;Hello World!&quot; if there's no ~np~$foo~/np~ replacement.
+
+!! Templating Functions
+
+* ~np~FileReplace($filename, $repl)~/np~: fills in a template file
+* ~np~StringReplace($string, $repl)~/np~: fills in a string template
+* ~np~SimpleReplace($string, $fullrepl, $simprepl)~/np~: base function which performs the templating.  The ~np~$fullrepl~/np~ variables are allowed to contain templates; ~np~$simprepl~/np~ should not.
+
+~np~FileReplace~/np~ and ~np~StringReplace~/np~ use the full collection of predefined replacements, including the globals, defined constants, and the contents of ~np~$_SERVER~/np~, ~np~$_COOKIE~/np~, ~np~$_SESSION~/np~, ~np~$_GET~/np~, and ~np~$_POST~/np~ when available (and when they don't overwrite specified variables).
+
+The Temple class maintains a collection of global replacements, for which the following functions are avaialble:
+
+* ~np~GetReplaces($key)~/np~: return the current replacement for a given key, or null if it hasn't been provided.
+* ~np~SetReplaces($key, $value)~/np~: sets a replacement into the global collection.
+* ~np~AddReplaces($key, $value)~/np~: append $value to the current replacement for ~np~$key~/np~ (array concatenation or string concatenation if the value already exists; setting it if it doesn't).
