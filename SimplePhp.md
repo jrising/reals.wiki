@@ -4,6 +4,8 @@ The core html generation functions create tags with attributes, and maintain ind
 * soltag: a &quot;solitary tag&quot; with no content and no closing tag
 
 For example:
-`&lt;ul&gt;`
-`  &lt;li&gt;&lt;img src=&quot;pic.jpeg&quot; /&gt;`
-`&lt;/ul&gt;`
+```
+&lt;ul&gt;
+  &lt;li&gt;&lt;img src=&quot;pic.jpeg&quot; /&gt;
+&lt;/ul&gt;
+```
