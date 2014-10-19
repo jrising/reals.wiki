@@ -11,6 +11,7 @@ The error system is built on the following premises:
 ## Error Generation Functions
 
 The error functions perform the following actions:
+
 1. Increase the error state
 1. Add an error entry to the error repository, with traceback information
 1. Return the new error's id
