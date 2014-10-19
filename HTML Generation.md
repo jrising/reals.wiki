@@ -2,7 +2,7 @@ In conjunction with the [[Template System]], reals offers extensive functions wh
 
 ## Core Components
 
-* simple.php: Abstract, core system for generating tags-- SimplePhp
+* simple.php: Abstract, core system for generating tags-- [[SimplePhp]]
 * tags.php
 * form.php
 * css.php
