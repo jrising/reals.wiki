@@ -1,6 +1,6 @@
-!Reals Documentation
+# Reals Documentation
 
-!! Examples of Reals in Action
+## Examples of Reals in Action
 * General Sharing System
 * Product and Payment System
 * Departure World
