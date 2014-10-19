@@ -1,6 +1,7 @@
 The Reals Error System:
 
 The error system is built on the following premises:
+
 1. When errors happen, functions should continue to provide return values to allow processing to continue as well as possible.
 1. Error status can be contained in a global repository, and should have as much information as possible.
 1. After page is generation is complete, the script can look at unresolved errors, and either display a message at the top of the page, or (beyond a certain threshold) display a special error page, and email the administrators about the errors.
