@@ -8,12 +8,12 @@
 
 [[Todos]]
 
-[Structure]
+[[Structure]]
 
-[Error System]: errors/
-[Template System]:
-[HTML Generation]
-[Forms System]
-[Cache System]
-[Automatic Image Generation]
-[Dependencies]
+[[Error System]]: errors/
+[[Template System]]
+[[HTML Generation]]
+[[Forms System]]
+[[Cache System]]
+[[Automatic Image Generation]]
+[[Dependencies]]
