@@ -5,7 +5,7 @@ The core html generation functions create tags with attributes, and maintain ind
 
 For example:
 ```
-&lt;ul&gt;
-  &lt;li&gt;&lt;img src=&quot;pic.jpeg&quot; /&gt;
-&lt;/ul&gt;
+<ul>
+  <li><img src="pic.jpeg" />
+</ul>
 ```
