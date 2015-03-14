@@ -11,7 +11,7 @@ See `scripts/promocode.php` for a good example of a remotely called script.
 Command line scripts take arguments of the form `$key=$value` (using quotes around the key=value unit as needed).
 Web scripts use standard GET or POST arguments.  To create a script that can take all input methods, you can use the following code at the top of your script:
 
-{{{
+```
 if (isset($argv) && $argv) {
     for ($i = 1; $i < count($argv) ; $i++) {
         $it = split("=", $argv[$i]);
@@ -23,15 +23,15 @@ if (isset($argv) && $argv) {
 }
 
 $form = $_GET + $_POST;
-}}}
+```
 
 = Output =
 
 The general output syntax for our remote scripts is:
-{{{
+```
   name=value [tab] name=value [tab] name=value ...
   name=value [tab] name=value [tab] name=value ...
   ...
-}}}
+```
 
 This is interpreted into a number-keyed array (0 indexed) containing string-keyed arrays (from the "name" elements).
