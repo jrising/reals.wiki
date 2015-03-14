@@ -1,4 +1,4 @@
-Also see the [Form Checking System].
+Also see the [[Form Checking System]].
 
 Access/Drupal/NormaTec/SoundSpectrum
 
