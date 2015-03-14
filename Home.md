@@ -22,4 +22,6 @@
 
 [[Automatic Image Generation]]
 
+[[Remote Script Interface]]
+
 [[Dependencies]]
