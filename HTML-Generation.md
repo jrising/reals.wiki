@@ -16,6 +16,6 @@ In conjunction with the [[Template System]], reals offers extensive functions wh
 
 ## High-Level Widgets
 
-* table.php
+* table.php - See [[Table Generation]].
 * calendar.php
 * thermo/
